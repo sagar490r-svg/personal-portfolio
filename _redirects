@@ -1,0 +1,15 @@
+# Netlify clean URL redirects
+/about    /about/    301
+/terms    /terms/    301
+/blog     /blog/     301
+
+# Legacy .html → clean URLs
+/blog/complete-guide-geo-generative-engine-optimization.html  /blog/complete-guide-geo-generative-engine-optimization/  301
+/blog/future-of-seo-ai-search-2025.html                       /blog/future-of-seo-ai-search-2025/                       301
+/blog/how-to-measure-ai-search-visibility-kpis.html           /blog/how-to-measure-ai-search-visibility-kpis/           301
+/blog/llms-txt-md-files-ai-visibility.html                    /blog/llms-txt-md-files-ai-visibility/                    301
+/blog/right-prompts-llm-tracking-aeo.html                     /blog/right-prompts-llm-tracking-aeo/                     301
+/blog/track-brand-sentiment-llms.html                         /blog/track-brand-sentiment-llms/                         301
+
+# Old v8 filename
+/sagaraiseo_v8_FINAL.html  /  301
